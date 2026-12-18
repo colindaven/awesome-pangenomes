@@ -134,6 +134,8 @@ A new section for microbial genomes has also been added, these tools may not sca
 | [PanAligner](https://github.com/at-cg/PanAligner) | [GitHub](https://github.com/at-cg/PanAligner) | Align long reads to pangenomes | |
 | [poasta](https://github.com/broadinstitute/poasta) | [GitHub](https://github.com/broadinstitute/poasta) | Fast, gap-affine sequence-to-graph and partial order aligner and MSA construction | |
 | [PALSS](https://github.com/ldenti/palss) | [GitHub](https://github.com/ldenti/palss) ([paper](https://doi.org/10.1101/gr.280567.125)) | Pangenome Graph Augmentation from Long-reads Specific Strings | |
+| [TagAlign](https://github.com/asulovar/tagalign) | [GitHub](https://github.com/asulovar/tagalign) ([paper]( x )) | Align long reads to a pangenomic graph but keep GRCh38 coordinates | |
+
 
 # SNP and Structural Variant callers and genotypers
 
